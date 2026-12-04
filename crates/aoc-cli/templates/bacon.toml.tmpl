@@ -1,0 +1,17 @@
+default_job = "test"
+
+[jobs.clippy]
+command = ["cargo", "clippy", "--all-targets", "--", "-D", "warnings"]
+need_stdout = false
+
+[jobs.test]
+command = ["cargo", "test", "--", "--nocapture"]
+need_stdout = true
+
+[jobs.run]
+command = ["cargo", "run", "--release"]
+need_stdout = true
+allow_warnings = true
+
+[keybindings]
+r = "job:run"

@@ -1,0 +1,14 @@
+[package]
+name = "aoc-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "aoc"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap = { version = "4.6", features = ["derive"] }
+jiff = "1.1"
+ureq = "3.5"
